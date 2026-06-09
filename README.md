@@ -1,6 +1,6 @@
 <!-- CABEÇALHO COM EFEITO DE ONDA E DIGITAÇÃO -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,18,24,30&height=200&section=header&text=✨%20Fulano%20de%20Tal%20✨&fontSize=50&fontColor=white&animation=fadeIn&fontAlignY=35" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,18,24,30&height=200&section=header&text=✨%20DEV%20 %20Miiler%20✨&fontSize=50&fontColor=white&animation=fadeIn&fontAlignY=35" width="100%"/>
 </p>
 
 <p align="center">
